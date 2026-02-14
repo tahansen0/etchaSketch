@@ -1,0 +1,23 @@
+{
+  "name": "etchasketch",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tahansen0/etchaSketch.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tahansen0/etchaSketch/issues"
+  },
+  "homepage": "https://github.com/tahansen0/etchaSketch#readme",
+  "dependencies": {
+    "node": "^25.6.0"
+  }
+}
